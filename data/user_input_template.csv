@@ -1,0 +1,3 @@
+transaction_id,date,category,description,amount,payment_method,merchant,city,type
+TXN-00001,2025-01-01,Food,Lunch with team,350,UPI,Cafe,Bengaluru,Expense
+TXN-00002,2025-01-02,Salary,Monthly salary credit,55000,Net Banking,Employer,Bengaluru,Income

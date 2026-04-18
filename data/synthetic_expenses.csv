@@ -1,0 +1,548 @@
+transaction_id,date,category,description,amount,payment_method,merchant,city,type
+TXN-00001,2025-01-01,Salary,Monthly salary credit,84348.0,Net Banking,Primary Employer,Hyderabad,Income
+TXN-00002,2025-01-03,Rent,Monthly rent transfer,18687.0,Net Banking,Property Owner,Mumbai,Expense
+TXN-00038,2025-01-03,Entertainment,Weekend entertainment spend,411.0,Debit Card,BookMyShow,Pune,Expense
+TXN-00044,2025-01-04,Healthcare,Health and wellness expense,3128.0,Credit Card,Apollo Pharmacy,Bengaluru,Expense
+TXN-00026,2025-01-05,Utilities,Monthly utility payment,1292.0,UPI,Broadband,Delhi,Expense
+TXN-00005,2025-01-06,Subscriptions,Recurring digital subscription,1214.0,UPI,Cloud Tool,Hyderabad,Expense
+TXN-00033,2025-01-10,Food,Dining or food delivery,578.0,Cash,Swiggy,Hyderabad,Expense
+TXN-00036,2025-01-10,Groceries,Household grocery purchase,1684.0,UPI,Local Market,Hyderabad,Expense
+TXN-00037,2025-01-10,Transport,Daily travel expense,98.0,UPI,Uber,Chennai,Expense
+TXN-00042,2025-01-10,Transport,Daily travel expense,169.0,UPI,Metro Card,Pune,Expense
+TXN-00028,2025-01-11,Groceries,Household grocery purchase,1741.0,Cash,DMart,Chennai,Expense
+TXN-00010,2025-01-12,Entertainment,Weekend entertainment spend,2671.25,Credit Card,Gaming Store,Chennai,Expense
+TXN-00011,2025-01-12,Food,Dining or food delivery,876.25,UPI,Swiggy,Pune,Expense
+TXN-00041,2025-01-12,Groceries,Household grocery purchase,1531.0,UPI,BigBasket,Chennai,Expense
+TXN-00006,2025-01-14,Groceries,Household grocery purchase,392.0,UPI,Reliance Fresh,Chennai,Expense
+TXN-00008,2025-01-14,Travel,Planned travel expense,8199.0,Credit Card,Hotel,Pune,Expense
+TXN-00004,2025-01-15,Subscriptions,Recurring digital subscription,296.0,Credit Card,Cloud Tool,Delhi,Expense
+TXN-00012,2025-01-15,Groceries,Household grocery purchase,1125.0,UPI,Reliance Fresh,Bengaluru,Expense
+TXN-00032,2025-01-15,Groceries,Household grocery purchase,1578.0,Debit Card,BigBasket,Pune,Expense
+TXN-00003,2025-01-16,Utilities,Monthly utility payment,2156.0,Cash,Water Bill,Pune,Expense
+TXN-00009,2025-01-16,Food,Dining or food delivery,152.0,Cash,Cafe,Bengaluru,Expense
+TXN-00017,2025-01-16,Food,Dining or food delivery,535.0,UPI,Swiggy,Bengaluru,Expense
+TXN-00039,2025-01-16,Education,Learning and skill-building expense,1148.85,Debit Card,Bookstore,Delhi,Expense
+TXN-00020,2025-01-19,Food,Dining or food delivery,177.5,UPI,Zomato,Delhi,Expense
+TXN-00018,2025-01-21,Utilities,Monthly utility payment,1248.0,Debit Card,Water Bill,Bengaluru,Expense
+TXN-00035,2025-01-21,Food,Dining or food delivery,225.0,Cash,Cafe,Bengaluru,Expense
+TXN-00015,2025-01-22,Groceries,Household grocery purchase,1541.0,UPI,BigBasket,Pune,Expense
+TXN-00027,2025-01-22,Food,Dining or food delivery,580.0,UPI,Cafe,Delhi,Expense
+TXN-00031,2025-01-22,Food,Dining or food delivery,267.0,Cash,Cafe,Mumbai,Expense
+TXN-00025,2025-01-23,Food,Dining or food delivery,644.0,UPI,Swiggy,Chennai,Expense
+TXN-00030,2025-01-23,Food,Dining or food delivery,319.0,Debit Card,Swiggy,Bengaluru,Expense
+TXN-00043,2025-01-23,Utilities,Monthly utility payment,1709.0,Cash,Water Bill,Mumbai,Expense
+TXN-00019,2025-01-24,Utilities,Monthly utility payment,1418.0,UPI,Broadband,Hyderabad,Expense
+TXN-00029,2025-01-24,Food,Dining or food delivery,927.36,Debit Card,Zomato,Pune,Expense
+TXN-00034,2025-01-24,Groceries,Household grocery purchase,894.0,UPI,Local Market,Bengaluru,Expense
+TXN-00016,2025-01-25,Utilities,Monthly utility payment,1249.0,Credit Card,Water Bill,Pune,Expense
+TXN-00007,2025-01-26,Utilities,Monthly utility payment,697.0,Cash,Water Bill,Delhi,Expense
+TXN-00013,2025-01-26,Utilities,Monthly utility payment,575.0,Cash,Electricity Board,Pune,Expense
+TXN-00024,2025-01-26,Groceries,Household grocery purchase,768.0,UPI,BigBasket,Pune,Expense
+TXN-00014,2025-01-27,Shopping,Lifestyle or personal shopping,2050.0,Credit Card,Local Store,Mumbai,Expense
+TXN-00022,2025-01-29,Food,Dining or food delivery,374.08,Cash,Zomato,Hyderabad,Expense
+TXN-00040,2025-01-30,Food,Dining or food delivery,405.44,UPI,Cafe,Hyderabad,Expense
+TXN-00021,2025-01-31,Food,Dining or food delivery,832.16,UPI,Swiggy,Mumbai,Expense
+TXN-00023,2025-01-31,Entertainment,Weekend entertainment spend,1546.0,Debit Card,Gaming Store,Delhi,Expense
+TXN-00045,2025-02-02,Salary,Monthly salary credit,78670.0,Net Banking,Primary Employer,Delhi,Income
+TXN-00078,2025-02-02,Food,Dining or food delivery,995.0,UPI,Cafe,Bengaluru,Expense
+TXN-00046,2025-02-03,Rent,Monthly rent transfer,24466.0,Net Banking,Property Owner,Mumbai,Expense
+TXN-00049,2025-02-03,Subscriptions,Recurring digital subscription,492.0,UPI,Netflix,Bengaluru,Expense
+TXN-00091,2025-02-03,Entertainment,Weekend entertainment spend,1383.0,Debit Card,BookMyShow,Chennai,Expense
+TXN-00057,2025-02-04,Utilities,Monthly utility payment,2145.0,Credit Card,Electricity Board,Hyderabad,Expense
+TXN-00082,2025-02-04,Transport,Daily travel expense,345.0,Debit Card,Metro Card,Chennai,Expense
+TXN-00084,2025-02-04,Transport,Daily travel expense,215.0,UPI,Ola,Delhi,Expense
+TXN-00054,2025-02-05,Groceries,Household grocery purchase,819.0,Debit Card,Reliance Fresh,Bengaluru,Expense
+TXN-00089,2025-02-05,Food,Dining or food delivery,657.0,Cash,Swiggy,Mumbai,Expense
+TXN-00095,2025-02-05,Transport,Daily travel expense,86.0,UPI,Metro Card,Pune,Expense
+TXN-00055,2025-02-06,Food,Dining or food delivery,849.0,Debit Card,Quick Bites,Delhi,Expense
+TXN-00077,2025-02-07,Food,Dining or food delivery,589.0,UPI,Cafe,Mumbai,Expense
+TXN-00048,2025-02-08,Subscriptions,Recurring digital subscription,1289.0,Credit Card,Cloud Tool,Hyderabad,Expense
+TXN-00066,2025-02-08,Shopping,Lifestyle or personal shopping,3688.0,Credit Card,Flipkart,Delhi,Expense
+TXN-00094,2025-02-08,Transport,Daily travel expense,121.0,Cash,Uber,Mumbai,Expense
+TXN-00052,2025-02-11,Groceries,Household grocery purchase,1392.0,UPI,Reliance Fresh,Bengaluru,Expense
+TXN-00071,2025-02-11,Transport,Daily travel expense,200.0,UPI,Uber,Pune,Expense
+TXN-00085,2025-02-11,Food,Dining or food delivery,658.0,UPI,Zomato,Mumbai,Expense
+TXN-00068,2025-02-12,Food,Dining or food delivery,797.0,Cash,Zomato,Chennai,Expense
+TXN-00073,2025-02-13,Groceries,Household grocery purchase,429.0,UPI,Reliance Fresh,Bengaluru,Expense
+TXN-00083,2025-02-13,Food,Dining or food delivery,621.0,UPI,Cafe,Bengaluru,Expense
+TXN-00062,2025-02-14,Healthcare,Health and wellness expense,372.0,Debit Card,Clinic,Bengaluru,Expense
+TXN-00065,2025-02-14,Entertainment,Weekend entertainment spend,1902.0,Cash,BookMyShow,Bengaluru,Expense
+TXN-00087,2025-02-14,Food,Dining or food delivery,456.0,Debit Card,Cafe,Delhi,Expense
+TXN-00051,2025-02-15,Food,Dining or food delivery,170.0,Cash,Quick Bites,Delhi,Expense
+TXN-00056,2025-02-15,Groceries,Household grocery purchase,1699.0,UPI,BigBasket,Mumbai,Expense
+TXN-00061,2025-02-15,Transport,Daily travel expense,624.0,UPI,Ola,Chennai,Expense
+TXN-00067,2025-02-15,Transport,Daily travel expense,846.0,Cash,Fuel Station,Mumbai,Expense
+TXN-00060,2025-02-16,Groceries,Household grocery purchase,1688.0,UPI,BigBasket,Delhi,Expense
+TXN-00076,2025-02-16,Shopping,Lifestyle or personal shopping,673.0,UPI,Flipkart,Chennai,Expense
+TXN-00063,2025-02-18,Groceries,Household grocery purchase,1371.0,UPI,BigBasket,Bengaluru,Expense
+TXN-00081,2025-02-18,Entertainment,Weekend entertainment spend,1503.0,Cash,Gaming Store,Pune,Expense
+TXN-00088,2025-02-19,Shopping,Lifestyle or personal shopping,2712.0,Cash,Lifestyle,Hyderabad,Expense
+TXN-00086,2025-02-20,Food,Dining or food delivery,699.0,Debit Card,Quick Bites,Chennai,Expense
+TXN-00070,2025-02-21,Shopping,Lifestyle or personal shopping,4337.0,Net Banking,Amazon,Bengaluru,Expense
+TXN-00058,2025-02-22,Utilities,Monthly utility payment,1446.0,UPI,Broadband,Chennai,Expense
+TXN-00059,2025-02-23,Entertainment,Weekend entertainment spend,517.5,Net Banking,Weekend Plan,Bengaluru,Expense
+TXN-00096,2025-02-23,Refund,Refund from prior purchase,3126.0,Net Banking,Refund Credit,Chennai,Income
+TXN-00050,2025-02-24,Entertainment,Weekend entertainment spend,1987.0,Net Banking,BookMyShow,Bengaluru,Expense
+TXN-00074,2025-02-24,Groceries,Household grocery purchase,332.0,Cash,DMart,Hyderabad,Expense
+TXN-00075,2025-02-24,Food,Dining or food delivery,394.24,Debit Card,Quick Bites,Hyderabad,Expense
+TXN-00079,2025-02-24,Groceries,Household grocery purchase,876.0,UPI,Local Market,Chennai,Expense
+TXN-00080,2025-02-24,Healthcare,Health and wellness expense,995.0,Credit Card,Lab Test,Pune,Expense
+TXN-00047,2025-02-25,Utilities,Monthly utility payment,1542.0,Cash,Electricity Board,Hyderabad,Expense
+TXN-00069,2025-02-25,Food,Dining or food delivery,568.96,UPI,Swiggy,Chennai,Expense
+TXN-00072,2025-02-26,Groceries,Household grocery purchase,1678.0,UPI,Reliance Fresh,Bengaluru,Expense
+TXN-00090,2025-02-26,Shopping,Lifestyle or personal shopping,1028.0,Cash,Local Store,Hyderabad,Expense
+TXN-00053,2025-02-27,Food,Dining or food delivery,160.16,Debit Card,Swiggy,Chennai,Expense
+TXN-00092,2025-02-27,Groceries,Household grocery purchase,1737.0,Cash,BigBasket,Pune,Expense
+TXN-00064,2025-02-28,Transport,Daily travel expense,228.0,Debit Card,Fuel Station,Delhi,Expense
+TXN-00093,2025-02-28,Entertainment,Weekend entertainment spend,1801.0,Net Banking,Weekend Plan,Bengaluru,Expense
+TXN-00107,2025-03-01,Travel,Planned travel expense,8603.75,Credit Card,Trip Booking,Chennai,Expense
+TXN-00124,2025-03-02,Transport,Daily travel expense,83.0,Debit Card,Uber,Delhi,Expense
+TXN-00097,2025-03-03,Salary,Monthly salary credit,77942.0,Net Banking,Primary Employer,Delhi,Income
+TXN-00140,2025-03-03,Shopping,Lifestyle or personal shopping,3788.0,UPI,Amazon,Mumbai,Expense
+TXN-00100,2025-03-04,Rent,Monthly rent transfer,18701.0,Net Banking,Landlord Transfer,Hyderabad,Expense
+TXN-00112,2025-03-04,Travel,Planned travel expense,1831.0,Credit Card,Trip Booking,Pune,Expense
+TXN-00122,2025-03-05,Entertainment,Weekend entertainment spend,353.0,UPI,BookMyShow,Mumbai,Expense
+TXN-00115,2025-03-08,Groceries,Household grocery purchase,1575.0,UPI,Local Market,Bengaluru,Expense
+TXN-00118,2025-03-08,Shopping,Lifestyle or personal shopping,728.0,Net Banking,Lifestyle,Chennai,Expense
+TXN-00143,2025-03-08,Groceries,Household grocery purchase,1181.0,UPI,Reliance Fresh,Bengaluru,Expense
+TXN-00098,2025-03-10,Freelance,Freelance payment received,15243.0,Net Banking,Client Payment,Chennai,Income
+TXN-00104,2025-03-10,Subscriptions,Recurring digital subscription,330.0,UPI,Cloud Tool,Bengaluru,Expense
+TXN-00133,2025-03-10,Groceries,Household grocery purchase,898.0,UPI,DMart,Delhi,Expense
+TXN-00099,2025-03-11,Bonus,Quarterly or festive bonus,21361.0,Net Banking,Performance Bonus,Bengaluru,Income
+TXN-00134,2025-03-11,Transport,Daily travel expense,544.0,Cash,Metro Card,Pune,Expense
+TXN-00139,2025-03-12,Shopping,Lifestyle or personal shopping,2477.0,UPI,Amazon,Bengaluru,Expense
+TXN-00101,2025-03-14,Utilities,Monthly utility payment,2058.0,Credit Card,Water Bill,Pune,Expense
+TXN-00105,2025-03-14,Food,Dining or food delivery,213.0,Cash,Cafe,Chennai,Expense
+TXN-00110,2025-03-14,Shopping,Lifestyle or personal shopping,1681.0,Debit Card,Local Store,Mumbai,Expense
+TXN-00111,2025-03-14,Food,Dining or food delivery,496.0,Debit Card,Quick Bites,Hyderabad,Expense
+TXN-00142,2025-03-14,Groceries,Household grocery purchase,1532.0,UPI,Reliance Fresh,Chennai,Expense
+TXN-00120,2025-03-15,Groceries,Household grocery purchase,562.0,UPI,BigBasket,Bengaluru,Expense
+TXN-00129,2025-03-15,Groceries,Household grocery purchase,1038.0,UPI,Reliance Fresh,Delhi,Expense
+TXN-00137,2025-03-16,Entertainment,Weekend entertainment spend,1673.75,UPI,Weekend Plan,Chennai,Expense
+TXN-00141,2025-03-16,Food,Dining or food delivery,307.5,Debit Card,Cafe,Mumbai,Expense
+TXN-00121,2025-03-17,Entertainment,Weekend entertainment spend,1479.0,Net Banking,BookMyShow,Delhi,Expense
+TXN-00123,2025-03-17,Utilities,Monthly utility payment,2165.0,Cash,Water Bill,Hyderabad,Expense
+TXN-00127,2025-03-18,Groceries,Household grocery purchase,635.0,UPI,Local Market,Delhi,Expense
+TXN-00128,2025-03-18,Utilities,Monthly utility payment,863.0,Debit Card,Broadband,Chennai,Expense
+TXN-00136,2025-03-18,Food,Dining or food delivery,507.0,UPI,Cafe,Chennai,Expense
+TXN-00103,2025-03-19,Subscriptions,Recurring digital subscription,460.0,Credit Card,Cloud Tool,Delhi,Expense
+TXN-00109,2025-03-19,Utilities,Monthly utility payment,1380.0,UPI,Electricity Board,Delhi,Expense
+TXN-00135,2025-03-20,Utilities,Monthly utility payment,969.0,Cash,Electricity Board,Delhi,Expense
+TXN-00102,2025-03-21,Utilities,Monthly utility payment,1000.0,Net Banking,Water Bill,Pune,Expense
+TXN-00114,2025-03-21,Groceries,Household grocery purchase,1305.0,UPI,Local Market,Mumbai,Expense
+TXN-00125,2025-03-22,Groceries,Household grocery purchase,825.0,UPI,BigBasket,Delhi,Expense
+TXN-00138,2025-03-23,Transport,Daily travel expense,507.0,UPI,Ola,Pune,Expense
+TXN-00131,2025-03-25,Food,Dining or food delivery,633.92,UPI,Zomato,Hyderabad,Expense
+TXN-00113,2025-03-26,Groceries,Household grocery purchase,1282.0,Cash,Local Market,Bengaluru,Expense
+TXN-00117,2025-03-26,Groceries,Household grocery purchase,1189.0,UPI,Local Market,Pune,Expense
+TXN-00132,2025-03-27,Food,Dining or food delivery,312.48,UPI,Quick Bites,Hyderabad,Expense
+TXN-00108,2025-03-28,Shopping,Lifestyle or personal shopping,3048.0,UPI,Amazon,Delhi,Expense
+TXN-00144,2025-03-28,Refund,Refund from prior purchase,583.0,Net Banking,Refund Credit,Chennai,Income
+TXN-00116,2025-03-29,Utilities,Monthly utility payment,2037.0,UPI,Electricity Board,Bengaluru,Expense
+TXN-00119,2025-03-29,Entertainment,Weekend entertainment spend,2375.0,Net Banking,Weekend Plan,Chennai,Expense
+TXN-00106,2025-03-30,Entertainment,Weekend entertainment spend,1806.25,UPI,Gaming Store,Delhi,Expense
+TXN-00126,2025-03-31,Food,Dining or food delivery,577.92,Cash,Quick Bites,Chennai,Expense
+TXN-00130,2025-03-31,Groceries,Household grocery purchase,457.0,UPI,Local Market,Mumbai,Expense
+TXN-00154,2025-04-01,Transport,Daily travel expense,149.0,Debit Card,Ola,Mumbai,Expense
+TXN-00145,2025-04-02,Salary,Monthly salary credit,84302.0,Net Banking,Primary Employer,Delhi,Income
+TXN-00146,2025-04-02,Rent,Monthly rent transfer,19152.0,Net Banking,Property Owner,Pune,Expense
+TXN-00151,2025-04-03,Entertainment,Weekend entertainment spend,330.0,Debit Card,Gaming Store,Delhi,Expense
+TXN-00167,2025-04-04,Entertainment,Weekend entertainment spend,1828.0,Cash,Gaming Store,Hyderabad,Expense
+TXN-00181,2025-04-04,Food,Dining or food delivery,320.0,UPI,Cafe,Chennai,Expense
+TXN-00153,2025-04-06,Groceries,Household grocery purchase,702.0,Cash,BigBasket,Delhi,Expense
+TXN-00162,2025-04-06,Groceries,Household grocery purchase,1192.0,UPI,Local Market,Delhi,Expense
+TXN-00184,2025-04-06,Transport,Daily travel expense,899.0,Cash,Fuel Station,Pune,Expense
+TXN-00177,2025-04-08,Transport,Daily travel expense,784.0,UPI,Ola,Bengaluru,Expense
+TXN-00169,2025-04-09,Entertainment,Weekend entertainment spend,2143.0,Cash,Weekend Plan,Delhi,Expense
+TXN-00170,2025-04-09,Groceries,Household grocery purchase,313.0,UPI,Reliance Fresh,Pune,Expense
+TXN-00152,2025-04-10,Groceries,Household grocery purchase,530.0,UPI,BigBasket,Chennai,Expense
+TXN-00163,2025-04-10,Transport,Daily travel expense,545.0,UPI,Uber,Mumbai,Expense
+TXN-00157,2025-04-11,Shopping,Lifestyle or personal shopping,1824.0,Debit Card,Flipkart,Pune,Expense
+TXN-00158,2025-04-12,Shopping,Lifestyle or personal shopping,2519.0,Net Banking,Flipkart,Mumbai,Expense
+TXN-00161,2025-04-12,Utilities,Monthly utility payment,719.0,Credit Card,Electricity Board,Mumbai,Expense
+TXN-00168,2025-04-13,Utilities,Monthly utility payment,2146.0,Net Banking,Electricity Board,Bengaluru,Expense
+TXN-00185,2025-04-15,Food,Dining or food delivery,789.0,UPI,Swiggy,Delhi,Expense
+TXN-00160,2025-04-16,Transport,Daily travel expense,166.0,Debit Card,Uber,Delhi,Expense
+TXN-00178,2025-04-16,Utilities,Monthly utility payment,453.0,Debit Card,Water Bill,Pune,Expense
+TXN-00155,2025-04-17,Utilities,Monthly utility payment,1569.0,Cash,Broadband,Pune,Expense
+TXN-00159,2025-04-18,Shopping,Lifestyle or personal shopping,2037.0,Debit Card,Flipkart,Delhi,Expense
+TXN-00166,2025-04-19,Education,Learning and skill-building expense,2924.0,Net Banking,Coursera,Bengaluru,Expense
+TXN-00172,2025-04-20,Shopping,Lifestyle or personal shopping,839.0,Debit Card,Amazon,Hyderabad,Expense
+TXN-00175,2025-04-20,Entertainment,Weekend entertainment spend,2198.75,Net Banking,BookMyShow,Pune,Expense
+TXN-00183,2025-04-20,Travel,Planned travel expense,4653.75,Credit Card,Trip Booking,Delhi,Expense
+TXN-00182,2025-04-21,Groceries,Household grocery purchase,780.0,Debit Card,DMart,Pune,Expense
+TXN-00148,2025-04-22,Subscriptions,Recurring digital subscription,752.0,Credit Card,Netflix,Bengaluru,Expense
+TXN-00164,2025-04-22,Utilities,Monthly utility payment,1684.0,Net Banking,Water Bill,Hyderabad,Expense
+TXN-00156,2025-04-23,Groceries,Household grocery purchase,1374.0,UPI,DMart,Chennai,Expense
+TXN-00176,2025-04-23,Shopping,Lifestyle or personal shopping,2027.0,Net Banking,Amazon,Mumbai,Expense
+TXN-00180,2025-04-24,Food,Dining or food delivery,832.16,Cash,Quick Bites,Mumbai,Expense
+TXN-00147,2025-04-25,Utilities,Monthly utility payment,1553.0,UPI,Broadband,Pune,Expense
+TXN-00173,2025-04-25,Healthcare,Health and wellness expense,1589.0,Credit Card,Lab Test,Bengaluru,Expense
+TXN-00149,2025-04-26,Travel,Planned travel expense,10857.5,UPI,Hotel,Pune,Expense
+TXN-00171,2025-04-26,Travel,Planned travel expense,6233.75,Credit Card,Train Ticket,Chennai,Expense
+TXN-00179,2025-04-27,Utilities,Monthly utility payment,858.0,Debit Card,Electricity Board,Chennai,Expense
+TXN-00174,2025-04-29,Food,Dining or food delivery,173.6,Cash,Zomato,Bengaluru,Expense
+TXN-00150,2025-04-30,Groceries,Household grocery purchase,1030.0,UPI,DMart,Mumbai,Expense
+TXN-00165,2025-04-30,Transport,Daily travel expense,705.0,Debit Card,Metro Card,Chennai,Expense
+TXN-00194,2025-05-01,Healthcare,Health and wellness expense,1121.0,Debit Card,Apollo Pharmacy,Mumbai,Expense
+TXN-00205,2025-05-01,Transport,Daily travel expense,353.0,Debit Card,Ola,Delhi,Expense
+TXN-00186,2025-05-02,Salary,Monthly salary credit,67060.0,Net Banking,Primary Employer,Bengaluru,Income
+TXN-00200,2025-05-02,Groceries,Household grocery purchase,631.0,UPI,Reliance Fresh,Bengaluru,Expense
+TXN-00226,2025-05-02,Groceries,Household grocery purchase,1173.0,Debit Card,BigBasket,Mumbai,Expense
+TXN-00188,2025-05-03,Rent,Monthly rent transfer,25705.0,Net Banking,Property Owner,Chennai,Expense
+TXN-00218,2025-05-03,Groceries,Household grocery purchase,1391.0,UPI,DMart,Pune,Expense
+TXN-00198,2025-05-04,Utilities,Monthly utility payment,974.0,Cash,Water Bill,Hyderabad,Expense
+TXN-00220,2025-05-04,Food,Dining or food delivery,962.5,UPI,Swiggy,Hyderabad,Expense
+TXN-00199,2025-05-05,Food,Dining or food delivery,146.0,UPI,Quick Bites,Chennai,Expense
+TXN-00210,2025-05-05,Education,Learning and skill-building expense,778.0,Net Banking,Udemy,Mumbai,Expense
+TXN-00211,2025-05-05,Groceries,Household grocery purchase,421.0,UPI,Reliance Fresh,Hyderabad,Expense
+TXN-00216,2025-05-05,Shopping,Lifestyle or personal shopping,1773.0,Cash,Lifestyle,Bengaluru,Expense
+TXN-00225,2025-05-05,Transport,Daily travel expense,321.0,Debit Card,Ola,Hyderabad,Expense
+TXN-00209,2025-05-06,Entertainment,Weekend entertainment spend,543.0,UPI,Gaming Store,Mumbai,Expense
+TXN-00219,2025-05-06,Entertainment,Weekend entertainment spend,1899.0,Credit Card,Weekend Plan,Pune,Expense
+TXN-00224,2025-05-06,Transport,Daily travel expense,590.0,UPI,Uber,Mumbai,Expense
+TXN-00207,2025-05-08,Transport,Daily travel expense,788.0,UPI,Metro Card,Pune,Expense
+TXN-00212,2025-05-08,Transport,Daily travel expense,564.0,UPI,Metro Card,Chennai,Expense
+TXN-00222,2025-05-09,Travel,Planned travel expense,1912.5,UPI,Trip Booking,Bengaluru,Expense
+TXN-00208,2025-05-11,Education,Learning and skill-building expense,1996.0,Debit Card,Udemy,Delhi,Expense
+TXN-00191,2025-05-12,Subscriptions,Recurring digital subscription,419.0,UPI,YouTube Premium,Mumbai,Expense
+TXN-00204,2025-05-13,Groceries,Household grocery purchase,1588.0,UPI,BigBasket,Bengaluru,Expense
+TXN-00223,2025-05-13,Transport,Daily travel expense,184.0,Debit Card,Metro Card,Chennai,Expense
+TXN-00189,2025-05-14,Utilities,Monthly utility payment,1156.0,Net Banking,Water Bill,Chennai,Expense
+TXN-00227,2025-05-14,Refund,Refund from prior purchase,2592.0,Net Banking,Refund Credit,Hyderabad,Income
+TXN-00190,2025-05-15,Subscriptions,Recurring digital subscription,770.0,UPI,Cloud Tool,Mumbai,Expense
+TXN-00197,2025-05-15,Shopping,Lifestyle or personal shopping,1240.0,Debit Card,Amazon,Mumbai,Expense
+TXN-00203,2025-05-16,Food,Dining or food delivery,408.0,UPI,Swiggy,Delhi,Expense
+TXN-00192,2025-05-17,Entertainment,Weekend entertainment spend,837.5,Cash,Gaming Store,Hyderabad,Expense
+TXN-00206,2025-05-17,Shopping,Lifestyle or personal shopping,1541.0,Credit Card,Amazon,Hyderabad,Expense
+TXN-00213,2025-05-17,Healthcare,Health and wellness expense,2096.0,UPI,Clinic,Chennai,Expense
+TXN-00187,2025-05-18,Freelance,Freelance payment received,5194.0,Net Banking,Client Payment,Mumbai,Income
+TXN-00196,2025-05-19,Travel,Planned travel expense,8200.0,UPI,Train Ticket,Pune,Expense
+TXN-00217,2025-05-19,Groceries,Household grocery purchase,1049.0,UPI,DMart,Pune,Expense
+TXN-00221,2025-05-21,Groceries,Household grocery purchase,1324.0,UPI,BigBasket,Mumbai,Expense
+TXN-00214,2025-05-24,Healthcare,Health and wellness expense,1144.0,Credit Card,Apollo Pharmacy,Chennai,Expense
+TXN-00195,2025-05-25,Shopping,Lifestyle or personal shopping,3040.0,Net Banking,Flipkart,Delhi,Expense
+TXN-00201,2025-05-25,Transport,Daily travel expense,336.0,UPI,Uber,Bengaluru,Expense
+TXN-00202,2025-05-25,Food,Dining or food delivery,229.6,UPI,Quick Bites,Pune,Expense
+TXN-00193,2025-05-27,Food,Dining or food delivery,331.52,UPI,Zomato,Mumbai,Expense
+TXN-00215,2025-05-31,Transport,Daily travel expense,575.0,UPI,Fuel Station,Chennai,Expense
+TXN-00228,2025-06-01,Salary,Monthly salary credit,78838.0,Net Banking,Primary Employer,Hyderabad,Income
+TXN-00262,2025-06-01,Healthcare,Health and wellness expense,2555.0,Debit Card,Apollo Pharmacy,Mumbai,Expense
+TXN-00240,2025-06-03,Groceries,Household grocery purchase,918.0,UPI,Reliance Fresh,Mumbai,Expense
+TXN-00230,2025-06-04,Rent,Monthly rent transfer,22535.0,Net Banking,Landlord Transfer,Pune,Expense
+TXN-00251,2025-06-04,Education,Learning and skill-building expense,4085.95,Net Banking,Bookstore,Delhi,Expense
+TXN-00258,2025-06-04,Food,Dining or food delivery,249.0,UPI,Quick Bites,Hyderabad,Expense
+TXN-00264,2025-06-04,Groceries,Household grocery purchase,533.0,UPI,Local Market,Chennai,Expense
+TXN-00245,2025-06-05,Entertainment,Weekend entertainment spend,341.0,UPI,Gaming Store,Chennai,Expense
+TXN-00250,2025-06-05,Food,Dining or food delivery,335.0,Debit Card,Zomato,Pune,Expense
+TXN-00244,2025-06-06,Food,Dining or food delivery,385.0,UPI,Zomato,Mumbai,Expense
+TXN-00246,2025-06-06,Food,Dining or food delivery,192.0,Debit Card,Zomato,Pune,Expense
+TXN-00257,2025-06-07,Travel,Planned travel expense,7129.69,UPI,Airline,Pune,Expense
+TXN-00249,2025-06-08,Travel,Planned travel expense,9990.62,Credit Card,Hotel,Delhi,Expense
+TXN-00266,2025-06-08,Groceries,Household grocery purchase,839.0,Debit Card,BigBasket,Bengaluru,Expense
+TXN-00261,2025-06-10,Food,Dining or food delivery,298.0,Debit Card,Zomato,Bengaluru,Expense
+TXN-00267,2025-06-10,Utilities,Monthly utility payment,529.0,Net Banking,Broadband,Delhi,Expense
+TXN-00242,2025-06-12,Food,Dining or food delivery,374.0,Cash,Cafe,Delhi,Expense
+TXN-00256,2025-06-12,Food,Dining or food delivery,201.0,Debit Card,Quick Bites,Bengaluru,Expense
+TXN-00269,2025-06-12,Entertainment,Weekend entertainment spend,1164.0,UPI,Weekend Plan,Pune,Expense
+TXN-00233,2025-06-13,Subscriptions,Recurring digital subscription,618.0,UPI,Cloud Tool,Bengaluru,Expense
+TXN-00243,2025-06-13,Transport,Daily travel expense,552.0,UPI,Fuel Station,Bengaluru,Expense
+TXN-00259,2025-06-13,Food,Dining or food delivery,255.0,Debit Card,Swiggy,Bengaluru,Expense
+TXN-00248,2025-06-14,Transport,Daily travel expense,293.0,UPI,Uber,Bengaluru,Expense
+TXN-00229,2025-06-15,Bonus,Quarterly or festive bonus,17055.0,Net Banking,Performance Bonus,Pune,Income
+TXN-00247,2025-06-15,Food,Dining or food delivery,333.75,UPI,Quick Bites,Mumbai,Expense
+TXN-00263,2025-06-15,Transport,Daily travel expense,402.0,UPI,Metro Card,Delhi,Expense
+TXN-00253,2025-06-17,Groceries,Household grocery purchase,1516.0,Cash,Local Market,Delhi,Expense
+TXN-00254,2025-06-17,Groceries,Household grocery purchase,376.0,UPI,DMart,Bengaluru,Expense
+TXN-00234,2025-06-19,Subscriptions,Recurring digital subscription,603.0,Credit Card,Spotify,Pune,Expense
+TXN-00268,2025-06-20,Transport,Daily travel expense,233.0,Debit Card,Fuel Station,Chennai,Expense
+TXN-00239,2025-06-21,Education,Learning and skill-building expense,3661.6,Cash,Exam Fee,Hyderabad,Expense
+TXN-00238,2025-06-22,Shopping,Lifestyle or personal shopping,4299.0,Debit Card,Lifestyle,Bengaluru,Expense
+TXN-00271,2025-06-22,Refund,Refund from prior purchase,2604.0,Net Banking,Refund Credit,Bengaluru,Income
+TXN-00232,2025-06-25,Utilities,Monthly utility payment,422.0,Cash,Electricity Board,Delhi,Expense
+TXN-00231,2025-06-26,Utilities,Monthly utility payment,669.0,Net Banking,Broadband,Hyderabad,Expense
+TXN-00255,2025-06-26,Transport,Daily travel expense,510.0,UPI,Metro Card,Chennai,Expense
+TXN-00260,2025-06-26,Healthcare,Health and wellness expense,2467.0,Debit Card,Clinic,Hyderabad,Expense
+TXN-00237,2025-06-27,Food,Dining or food delivery,471.52,Debit Card,Cafe,Hyderabad,Expense
+TXN-00236,2025-06-28,Groceries,Household grocery purchase,781.0,Debit Card,DMart,Hyderabad,Expense
+TXN-00270,2025-06-28,Food,Dining or food delivery,739.2,UPI,Swiggy,Bengaluru,Expense
+TXN-00235,2025-06-29,Groceries,Household grocery purchase,1307.0,Debit Card,BigBasket,Chennai,Expense
+TXN-00252,2025-06-29,Groceries,Household grocery purchase,886.0,UPI,BigBasket,Mumbai,Expense
+TXN-00265,2025-06-29,Groceries,Household grocery purchase,827.0,UPI,Reliance Fresh,Bengaluru,Expense
+TXN-00241,2025-06-30,Food,Dining or food delivery,792.96,Debit Card,Cafe,Hyderabad,Expense
+TXN-00298,2025-07-01,Travel,Planned travel expense,7088.0,UPI,Trip Booking,Pune,Expense
+TXN-00317,2025-07-01,Food,Dining or food delivery,741.0,UPI,Quick Bites,Delhi,Expense
+TXN-00302,2025-07-02,Groceries,Household grocery purchase,771.0,Debit Card,DMart,Pune,Expense
+TXN-00272,2025-07-03,Salary,Monthly salary credit,80932.0,Net Banking,Primary Employer,Pune,Income
+TXN-00274,2025-07-03,Rent,Monthly rent transfer,20297.0,Net Banking,Property Owner,Pune,Expense
+TXN-00310,2025-07-04,Transport,Daily travel expense,158.0,Debit Card,Metro Card,Pune,Expense
+TXN-00316,2025-07-05,Transport,Daily travel expense,310.0,UPI,Uber,Mumbai,Expense
+TXN-00308,2025-07-06,Food,Dining or food delivery,612.5,UPI,Cafe,Mumbai,Expense
+TXN-00289,2025-07-08,Utilities,Monthly utility payment,710.0,Net Banking,Electricity Board,Mumbai,Expense
+TXN-00297,2025-07-08,Healthcare,Health and wellness expense,3068.0,Credit Card,Lab Test,Chennai,Expense
+TXN-00286,2025-07-09,Food,Dining or food delivery,211.0,Cash,Quick Bites,Bengaluru,Expense
+TXN-00290,2025-07-09,Groceries,Household grocery purchase,689.0,Debit Card,DMart,Pune,Expense
+TXN-00304,2025-07-09,Travel,Planned travel expense,2944.0,Credit Card,Trip Booking,Bengaluru,Expense
+TXN-00319,2025-07-09,Shopping,Lifestyle or personal shopping,3793.0,Debit Card,Lifestyle,Delhi,Expense
+TXN-00300,2025-07-10,Food,Dining or food delivery,308.0,UPI,Zomato,Hyderabad,Expense
+TXN-00311,2025-07-10,Food,Dining or food delivery,457.0,UPI,Swiggy,Delhi,Expense
+TXN-00288,2025-07-11,Groceries,Household grocery purchase,501.0,Debit Card,Local Market,Pune,Expense
+TXN-00273,2025-07-12,Freelance,Freelance payment received,15161.0,Net Banking,Client Payment,Hyderabad,Income
+TXN-00276,2025-07-12,Subscriptions,Recurring digital subscription,676.0,Credit Card,Cloud Tool,Bengaluru,Expense
+TXN-00285,2025-07-13,Utilities,Monthly utility payment,1125.0,Cash,Broadband,Delhi,Expense
+TXN-00281,2025-07-14,Healthcare,Health and wellness expense,2465.0,Credit Card,Lab Test,Chennai,Expense
+TXN-00279,2025-07-15,Education,Learning and skill-building expense,2129.0,Debit Card,Coursera,Mumbai,Expense
+TXN-00307,2025-07-15,Utilities,Monthly utility payment,601.0,Net Banking,Water Bill,Hyderabad,Expense
+TXN-00275,2025-07-17,Utilities,Monthly utility payment,2188.0,Credit Card,Electricity Board,Chennai,Expense
+TXN-00293,2025-07-17,Travel,Planned travel expense,4497.0,Credit Card,Train Ticket,Pune,Expense
+TXN-00296,2025-07-17,Transport,Daily travel expense,443.0,UPI,Metro Card,Pune,Expense
+TXN-00284,2025-07-19,Entertainment,Weekend entertainment spend,1552.5,Net Banking,Weekend Plan,Mumbai,Expense
+TXN-00306,2025-07-19,Groceries,Household grocery purchase,1476.0,Debit Card,BigBasket,Mumbai,Expense
+TXN-00277,2025-07-20,Food,Dining or food delivery,288.75,UPI,Quick Bites,Delhi,Expense
+TXN-00299,2025-07-20,Transport,Daily travel expense,454.0,Cash,Metro Card,Mumbai,Expense
+TXN-00301,2025-07-21,Groceries,Household grocery purchase,1515.0,UPI,DMart,Chennai,Expense
+TXN-00318,2025-07-21,Shopping,Lifestyle or personal shopping,1869.0,UPI,Amazon,Bengaluru,Expense
+TXN-00294,2025-07-22,Food,Dining or food delivery,759.0,UPI,Quick Bites,Hyderabad,Expense
+TXN-00303,2025-07-22,Groceries,Household grocery purchase,1450.0,UPI,Reliance Fresh,Bengaluru,Expense
+TXN-00309,2025-07-22,Utilities,Monthly utility payment,402.0,UPI,Water Bill,Chennai,Expense
+TXN-00278,2025-07-23,Food,Dining or food delivery,341.0,Cash,Cafe,Bengaluru,Expense
+TXN-00283,2025-07-23,Food,Dining or food delivery,659.0,Cash,Zomato,Delhi,Expense
+TXN-00287,2025-07-23,Utilities,Monthly utility payment,1593.0,UPI,Electricity Board,Chennai,Expense
+TXN-00314,2025-07-23,Entertainment,Weekend entertainment spend,1813.0,Debit Card,BookMyShow,Mumbai,Expense
+TXN-00282,2025-07-24,Transport,Daily travel expense,621.0,Debit Card,Uber,Mumbai,Expense
+TXN-00292,2025-07-24,Transport,Daily travel expense,289.0,UPI,Ola,Hyderabad,Expense
+TXN-00312,2025-07-24,Utilities,Monthly utility payment,1036.0,Cash,Electricity Board,Pune,Expense
+TXN-00313,2025-07-26,Shopping,Lifestyle or personal shopping,4246.0,Credit Card,Flipkart,Mumbai,Expense
+TXN-00320,2025-07-26,Groceries,Household grocery purchase,906.0,Debit Card,DMart,Hyderabad,Expense
+TXN-00295,2025-07-27,Education,Learning and skill-building expense,3148.0,Credit Card,Coursera,Chennai,Expense
+TXN-00305,2025-07-28,Transport,Daily travel expense,845.0,UPI,Ola,Chennai,Expense
+TXN-00315,2025-07-28,Groceries,Household grocery purchase,1133.0,UPI,Local Market,Mumbai,Expense
+TXN-00291,2025-07-30,Groceries,Household grocery purchase,1090.0,Debit Card,Reliance Fresh,Pune,Expense
+TXN-00280,2025-07-31,Utilities,Monthly utility payment,1923.0,UPI,Broadband,Chennai,Expense
+TXN-00321,2025-08-01,Salary,Monthly salary credit,83808.0,Net Banking,Primary Employer,Mumbai,Income
+TXN-00329,2025-08-01,Entertainment,Weekend entertainment spend,1355.0,Debit Card,Weekend Plan,Delhi,Expense
+TXN-00350,2025-08-01,Shopping,Lifestyle or personal shopping,2857.0,Credit Card,Lifestyle,Pune,Expense
+TXN-00341,2025-08-02,Food,Dining or food delivery,462.5,Cash,Zomato,Delhi,Expense
+TXN-00343,2025-08-02,Groceries,Household grocery purchase,428.0,UPI,DMart,Hyderabad,Expense
+TXN-00358,2025-08-02,Education,Learning and skill-building expense,3127.0,UPI,Coursera,Chennai,Expense
+TXN-00322,2025-08-03,Rent,Monthly rent transfer,23714.0,Net Banking,Landlord Transfer,Mumbai,Expense
+TXN-00336,2025-08-03,Healthcare,Health and wellness expense,1663.0,Debit Card,Lab Test,Chennai,Expense
+TXN-00360,2025-08-03,Transport,Daily travel expense,101.0,Debit Card,Ola,Pune,Expense
+TXN-00332,2025-08-04,Entertainment,Weekend entertainment spend,1862.0,Debit Card,Gaming Store,Bengaluru,Expense
+TXN-00339,2025-08-04,Groceries,Household grocery purchase,905.0,UPI,Reliance Fresh,Mumbai,Expense
+TXN-00325,2025-08-06,Subscriptions,Recurring digital subscription,350.0,Credit Card,Spotify,Pune,Expense
+TXN-00340,2025-08-06,Shopping,Lifestyle or personal shopping,1781.0,Credit Card,Flipkart,Mumbai,Expense
+TXN-00355,2025-08-06,Entertainment,Weekend entertainment spend,2139.0,Net Banking,Gaming Store,Mumbai,Expense
+TXN-00357,2025-08-06,Healthcare,Health and wellness expense,2033.0,Cash,Apollo Pharmacy,Chennai,Expense
+TXN-00338,2025-08-07,Utilities,Monthly utility payment,448.0,Net Banking,Electricity Board,Bengaluru,Expense
+TXN-00342,2025-08-07,Healthcare,Health and wellness expense,393.0,Cash,Lab Test,Bengaluru,Expense
+TXN-00361,2025-08-07,Transport,Daily travel expense,462.0,Debit Card,Ola,Bengaluru,Expense
+TXN-00364,2025-08-08,Transport,Daily travel expense,872.0,Debit Card,Uber,Chennai,Expense
+TXN-00354,2025-08-10,Food,Dining or food delivery,213.75,UPI,Zomato,Mumbai,Expense
+TXN-00346,2025-08-11,Education,Learning and skill-building expense,767.0,Net Banking,Bookstore,Pune,Expense
+TXN-00331,2025-08-12,Transport,Daily travel expense,479.0,UPI,Metro Card,Mumbai,Expense
+TXN-00333,2025-08-12,Food,Dining or food delivery,216.0,UPI,Cafe,Delhi,Expense
+TXN-00327,2025-08-13,Shopping,Lifestyle or personal shopping,4312.0,Net Banking,Local Store,Chennai,Expense
+TXN-00351,2025-08-13,Food,Dining or food delivery,705.0,Debit Card,Cafe,Pune,Expense
+TXN-00366,2025-08-13,Groceries,Household grocery purchase,1507.0,Cash,Reliance Fresh,Delhi,Expense
+TXN-00323,2025-08-14,Utilities,Monthly utility payment,794.0,Credit Card,Broadband,Hyderabad,Expense
+TXN-00345,2025-08-17,Travel,Planned travel expense,6023.75,Credit Card,Airline,Bengaluru,Expense
+TXN-00334,2025-08-18,Utilities,Monthly utility payment,1920.0,Credit Card,Electricity Board,Bengaluru,Expense
+TXN-00353,2025-08-18,Food,Dining or food delivery,332.0,Cash,Cafe,Delhi,Expense
+TXN-00335,2025-08-19,Groceries,Household grocery purchase,1637.0,UPI,Local Market,Hyderabad,Expense
+TXN-00328,2025-08-20,Groceries,Household grocery purchase,592.0,UPI,DMart,Hyderabad,Expense
+TXN-00349,2025-08-21,Groceries,Household grocery purchase,748.0,UPI,BigBasket,Mumbai,Expense
+TXN-00363,2025-08-21,Food,Dining or food delivery,237.0,UPI,Zomato,Pune,Expense
+TXN-00367,2025-08-23,Travel,Planned travel expense,7567.5,Credit Card,Trip Booking,Delhi,Expense
+TXN-00356,2025-08-24,Transport,Daily travel expense,700.0,Debit Card,Metro Card,Mumbai,Expense
+TXN-00347,2025-08-25,Groceries,Household grocery purchase,1767.0,UPI,DMart,Delhi,Expense
+TXN-00330,2025-08-26,Entertainment,Weekend entertainment spend,1155.0,Debit Card,BookMyShow,Bengaluru,Expense
+TXN-00324,2025-08-27,Subscriptions,Recurring digital subscription,285.0,Credit Card,Cloud Tool,Bengaluru,Expense
+TXN-00362,2025-08-28,Food,Dining or food delivery,853.44,Cash,Quick Bites,Delhi,Expense
+TXN-00352,2025-08-29,Food,Dining or food delivery,767.2,UPI,Zomato,Chennai,Expense
+TXN-00365,2025-08-29,Groceries,Household grocery purchase,1171.0,UPI,Local Market,Chennai,Expense
+TXN-00337,2025-08-30,Groceries,Household grocery purchase,777.0,Cash,BigBasket,Delhi,Expense
+TXN-00344,2025-08-30,Shopping,Lifestyle or personal shopping,3517.0,Net Banking,Amazon,Pune,Expense
+TXN-00348,2025-08-30,Travel,Planned travel expense,5443.75,Debit Card,Trip Booking,Delhi,Expense
+TXN-00326,2025-08-31,Groceries,Household grocery purchase,1781.0,UPI,Reliance Fresh,Chennai,Expense
+TXN-00359,2025-08-31,Transport,Daily travel expense,83.0,Cash,Metro Card,Bengaluru,Expense
+TXN-00381,2025-09-01,Groceries,Household grocery purchase,1544.0,UPI,Local Market,Bengaluru,Expense
+TXN-00368,2025-09-02,Salary,Monthly salary credit,68219.0,Net Banking,Primary Employer,Bengaluru,Income
+TXN-00369,2025-09-02,Rent,Monthly rent transfer,24701.0,Net Banking,Landlord Transfer,Mumbai,Expense
+TXN-00393,2025-09-02,Travel,Planned travel expense,3272.0,Credit Card,Hotel,Bengaluru,Expense
+TXN-00391,2025-09-03,Transport,Daily travel expense,108.0,UPI,Ola,Bengaluru,Expense
+TXN-00394,2025-09-05,Groceries,Household grocery purchase,552.0,Debit Card,BigBasket,Hyderabad,Expense
+TXN-00416,2025-09-05,Food,Dining or food delivery,301.0,UPI,Zomato,Pune,Expense
+TXN-00384,2025-09-06,Food,Dining or food delivery,330.0,UPI,Quick Bites,Pune,Expense
+TXN-00399,2025-09-06,Food,Dining or food delivery,746.25,UPI,Swiggy,Pune,Expense
+TXN-00378,2025-09-07,Groceries,Household grocery purchase,1079.0,Debit Card,DMart,Chennai,Expense
+TXN-00379,2025-09-07,Groceries,Household grocery purchase,1344.0,Debit Card,Reliance Fresh,Mumbai,Expense
+TXN-00420,2025-09-07,Groceries,Household grocery purchase,975.0,UPI,DMart,Delhi,Expense
+TXN-00389,2025-09-09,Food,Dining or food delivery,384.0,UPI,Swiggy,Delhi,Expense
+TXN-00414,2025-09-09,Transport,Daily travel expense,235.0,Debit Card,Fuel Station,Mumbai,Expense
+TXN-00380,2025-09-10,Groceries,Household grocery purchase,1701.0,UPI,Local Market,Chennai,Expense
+TXN-00398,2025-09-10,Food,Dining or food delivery,683.0,UPI,Swiggy,Hyderabad,Expense
+TXN-00370,2025-09-11,Utilities,Monthly utility payment,1714.0,UPI,Water Bill,Bengaluru,Expense
+TXN-00375,2025-09-11,Groceries,Household grocery purchase,1044.0,UPI,Local Market,Mumbai,Expense
+TXN-00386,2025-09-11,Shopping,Lifestyle or personal shopping,4274.0,UPI,Lifestyle,Chennai,Expense
+TXN-00407,2025-09-13,Utilities,Monthly utility payment,747.0,Cash,Water Bill,Hyderabad,Expense
+TXN-00383,2025-09-14,Groceries,Household grocery purchase,517.0,UPI,Local Market,Pune,Expense
+TXN-00408,2025-09-14,Food,Dining or food delivery,755.0,Debit Card,Quick Bites,Pune,Expense
+TXN-00419,2025-09-14,Shopping,Lifestyle or personal shopping,1607.0,Credit Card,Amazon,Delhi,Expense
+TXN-00397,2025-09-15,Groceries,Household grocery purchase,600.0,Debit Card,DMart,Delhi,Expense
+TXN-00405,2025-09-15,Food,Dining or food delivery,775.0,UPI,Zomato,Delhi,Expense
+TXN-00410,2025-09-15,Entertainment,Weekend entertainment spend,1146.0,Credit Card,Gaming Store,Hyderabad,Expense
+TXN-00374,2025-09-16,Groceries,Household grocery purchase,943.0,UPI,BigBasket,Delhi,Expense
+TXN-00372,2025-09-17,Subscriptions,Recurring digital subscription,336.0,Credit Card,YouTube Premium,Pune,Expense
+TXN-00417,2025-09-17,Utilities,Monthly utility payment,668.0,Debit Card,Electricity Board,Delhi,Expense
+TXN-00390,2025-09-18,Groceries,Household grocery purchase,1459.0,Debit Card,Reliance Fresh,Delhi,Expense
+TXN-00409,2025-09-18,Food,Dining or food delivery,430.0,UPI,Cafe,Pune,Expense
+TXN-00418,2025-09-18,Entertainment,Weekend entertainment spend,1709.0,Net Banking,BookMyShow,Mumbai,Expense
+TXN-00395,2025-09-20,Transport,Daily travel expense,593.0,Debit Card,Fuel Station,Mumbai,Expense
+TXN-00396,2025-09-20,Transport,Daily travel expense,789.0,UPI,Metro Card,Chennai,Expense
+TXN-00404,2025-09-22,Groceries,Household grocery purchase,1238.0,Debit Card,Reliance Fresh,Bengaluru,Expense
+TXN-00406,2025-09-22,Shopping,Lifestyle or personal shopping,3093.0,Cash,Lifestyle,Chennai,Expense
+TXN-00415,2025-09-22,Groceries,Household grocery purchase,1415.0,UPI,DMart,Pune,Expense
+TXN-00373,2025-09-23,Subscriptions,Recurring digital subscription,860.0,Credit Card,Spotify,Bengaluru,Expense
+TXN-00411,2025-09-23,Groceries,Household grocery purchase,849.0,Cash,BigBasket,Bengaluru,Expense
+TXN-00412,2025-09-23,Healthcare,Health and wellness expense,2424.0,Debit Card,Apollo Pharmacy,Bengaluru,Expense
+TXN-00387,2025-09-24,Transport,Daily travel expense,398.0,Debit Card,Metro Card,Mumbai,Expense
+TXN-00400,2025-09-24,Groceries,Household grocery purchase,1369.0,Debit Card,Local Market,Mumbai,Expense
+TXN-00421,2025-09-24,Refund,Refund from prior purchase,946.0,Net Banking,Refund Credit,Mumbai,Income
+TXN-00371,2025-09-25,Utilities,Monthly utility payment,1336.0,Debit Card,Broadband,Delhi,Expense
+TXN-00376,2025-09-25,Travel,Planned travel expense,3339.0,Debit Card,Airline,Chennai,Expense
+TXN-00392,2025-09-25,Travel,Planned travel expense,3140.0,UPI,Train Ticket,Hyderabad,Expense
+TXN-00401,2025-09-25,Groceries,Household grocery purchase,416.0,UPI,Reliance Fresh,Delhi,Expense
+TXN-00413,2025-09-25,Education,Learning and skill-building expense,978.0,UPI,Coursera,Delhi,Expense
+TXN-00377,2025-09-27,Utilities,Monthly utility payment,1048.0,UPI,Broadband,Delhi,Expense
+TXN-00382,2025-09-27,Healthcare,Health and wellness expense,1946.0,Credit Card,Lab Test,Pune,Expense
+TXN-00385,2025-09-27,Utilities,Monthly utility payment,1373.0,UPI,Water Bill,Chennai,Expense
+TXN-00403,2025-09-28,Transport,Daily travel expense,426.0,Cash,Fuel Station,Bengaluru,Expense
+TXN-00402,2025-09-29,Transport,Daily travel expense,438.0,UPI,Ola,Chennai,Expense
+TXN-00388,2025-09-30,Utilities,Monthly utility payment,1776.0,Debit Card,Broadband,Delhi,Expense
+TXN-00422,2025-10-01,Salary,Monthly salary credit,71820.0,Net Banking,Primary Employer,Delhi,Income
+TXN-00436,2025-10-01,Shopping,Lifestyle or personal shopping,5137.43,UPI,Lifestyle,Pune,Expense
+TXN-00425,2025-10-02,Rent,Monthly rent transfer,22314.0,Net Banking,Property Owner,Bengaluru,Expense
+TXN-00453,2025-10-03,Groceries,Household grocery purchase,501.0,Debit Card,Local Market,Hyderabad,Expense
+TXN-00451,2025-10-04,Food,Dining or food delivery,382.5,Debit Card,Zomato,Bengaluru,Expense
+TXN-00444,2025-10-05,Shopping,Lifestyle or personal shopping,3163.7,UPI,Amazon,Mumbai,Expense
+TXN-00464,2025-10-05,Education,Learning and skill-building expense,3551.0,Credit Card,Coursera,Delhi,Expense
+TXN-00437,2025-10-06,Shopping,Lifestyle or personal shopping,7036.28,Net Banking,Flipkart,Chennai,Expense
+TXN-00458,2025-10-06,Healthcare,Health and wellness expense,1830.0,Cash,Lab Test,Bengaluru,Expense
+TXN-00463,2025-10-06,Shopping,Lifestyle or personal shopping,3687.79,UPI,Local Store,Pune,Expense
+TXN-00445,2025-10-07,Food,Dining or food delivery,438.0,Debit Card,Zomato,Hyderabad,Expense
+TXN-00449,2025-10-07,Groceries,Household grocery purchase,875.0,UPI,DMart,Mumbai,Expense
+TXN-00447,2025-10-08,Food,Dining or food delivery,794.0,Debit Card,Swiggy,Mumbai,Expense
+TXN-00462,2025-10-09,Shopping,Lifestyle or personal shopping,5116.72,Debit Card,Flipkart,Pune,Expense
+TXN-00423,2025-10-10,Freelance,Freelance payment received,12710.0,Net Banking,Client Payment,Mumbai,Income
+TXN-00438,2025-10-10,Groceries,Household grocery purchase,1301.0,UPI,Local Market,Pune,Expense
+TXN-00460,2025-10-10,Food,Dining or food delivery,487.0,Cash,Cafe,Hyderabad,Expense
+TXN-00439,2025-10-11,Food,Dining or food delivery,1031.25,UPI,Cafe,Mumbai,Expense
+TXN-00442,2025-10-12,Transport,Daily travel expense,896.0,UPI,Fuel Station,Bengaluru,Expense
+TXN-00426,2025-10-13,Utilities,Monthly utility payment,1296.0,Cash,Broadband,Bengaluru,Expense
+TXN-00454,2025-10-13,Groceries,Household grocery purchase,1672.0,Debit Card,Reliance Fresh,Chennai,Expense
+TXN-00466,2025-10-13,Healthcare,Health and wellness expense,582.0,Debit Card,Apollo Pharmacy,Pune,Expense
+TXN-00430,2025-10-14,Food,Dining or food delivery,535.0,Debit Card,Quick Bites,Hyderabad,Expense
+TXN-00455,2025-10-17,Food,Dining or food delivery,156.0,UPI,Quick Bites,Chennai,Expense
+TXN-00456,2025-10-17,Utilities,Monthly utility payment,1768.0,UPI,Broadband,Bengaluru,Expense
+TXN-00467,2025-10-17,Refund,Refund from prior purchase,2557.0,Net Banking,Refund Credit,Chennai,Income
+TXN-00446,2025-10-20,Entertainment,Weekend entertainment spend,689.85,UPI,Weekend Plan,Delhi,Expense
+TXN-00465,2025-10-20,Transport,Daily travel expense,138.0,UPI,Fuel Station,Hyderabad,Expense
+TXN-00424,2025-10-21,Bonus,Quarterly or festive bonus,14277.0,Net Banking,Performance Bonus,Chennai,Income
+TXN-00432,2025-10-21,Travel,Planned travel expense,10863.45,Credit Card,Airline,Chennai,Expense
+TXN-00440,2025-10-22,Food,Dining or food delivery,304.0,Debit Card,Quick Bites,Pune,Expense
+TXN-00429,2025-10-23,Groceries,Household grocery purchase,274.0,UPI,Reliance Fresh,Delhi,Expense
+TXN-00431,2025-10-23,Groceries,Household grocery purchase,599.0,Debit Card,BigBasket,Pune,Expense
+TXN-00441,2025-10-23,Food,Dining or food delivery,730.0,UPI,Quick Bites,Mumbai,Expense
+TXN-00443,2025-10-23,Transport,Daily travel expense,744.0,UPI,Fuel Station,Bengaluru,Expense
+TXN-00427,2025-10-24,Utilities,Monthly utility payment,1522.0,Debit Card,Water Bill,Hyderabad,Expense
+TXN-00433,2025-10-24,Food,Dining or food delivery,352.8,Debit Card,Quick Bites,Hyderabad,Expense
+TXN-00435,2025-10-24,Groceries,Household grocery purchase,339.0,UPI,Reliance Fresh,Chennai,Expense
+TXN-00450,2025-10-25,Education,Learning and skill-building expense,2170.0,Cash,Exam Fee,Mumbai,Expense
+TXN-00457,2025-10-25,Education,Learning and skill-building expense,828.0,Net Banking,Bookstore,Delhi,Expense
+TXN-00428,2025-10-26,Subscriptions,Recurring digital subscription,1106.0,UPI,Cloud Tool,Delhi,Expense
+TXN-00459,2025-10-26,Shopping,Lifestyle or personal shopping,4753.51,Debit Card,Flipkart,Bengaluru,Expense
+TXN-00461,2025-10-26,Food,Dining or food delivery,973.0,UPI,Quick Bites,Chennai,Expense
+TXN-00452,2025-10-29,Food,Dining or food delivery,318.08,UPI,Zomato,Chennai,Expense
+TXN-00434,2025-10-31,Food,Dining or food delivery,590.24,UPI,Cafe,Mumbai,Expense
+TXN-00448,2025-10-31,Shopping,Lifestyle or personal shopping,1419.36,Debit Card,Flipkart,Bengaluru,Expense
+TXN-00468,2025-11-02,Salary,Monthly salary credit,87088.0,Net Banking,Primary Employer,Pune,Income
+TXN-00469,2025-11-02,Rent,Monthly rent transfer,19659.0,Net Banking,Landlord Transfer,Mumbai,Expense
+TXN-00480,2025-11-02,Shopping,Lifestyle or personal shopping,3023.51,Debit Card,Local Store,Bengaluru,Expense
+TXN-00487,2025-11-03,Transport,Daily travel expense,219.0,UPI,Ola,Pune,Expense
+TXN-00499,2025-11-03,Transport,Daily travel expense,628.0,Debit Card,Ola,Delhi,Expense
+TXN-00483,2025-11-04,Groceries,Household grocery purchase,345.0,UPI,Local Market,Bengaluru,Expense
+TXN-00484,2025-11-04,Shopping,Lifestyle or personal shopping,5479.92,UPI,Lifestyle,Pune,Expense
+TXN-00471,2025-11-05,Utilities,Monthly utility payment,1219.0,Net Banking,Electricity Board,Pune,Expense
+TXN-00481,2025-11-05,Travel,Planned travel expense,3742.2,UPI,Trip Booking,Pune,Expense
+TXN-00506,2025-11-05,Transport,Daily travel expense,700.0,Debit Card,Ola,Chennai,Expense
+TXN-00501,2025-11-06,Groceries,Household grocery purchase,473.0,UPI,BigBasket,Hyderabad,Expense
+TXN-00504,2025-11-06,Utilities,Monthly utility payment,987.0,Cash,Broadband,Mumbai,Expense
+TXN-00482,2025-11-10,Groceries,Household grocery purchase,701.0,UPI,BigBasket,Mumbai,Expense
+TXN-00493,2025-11-10,Groceries,Household grocery purchase,1325.0,Cash,Reliance Fresh,Pune,Expense
+TXN-00495,2025-11-10,Food,Dining or food delivery,442.0,UPI,Quick Bites,Pune,Expense
+TXN-00470,2025-11-11,Utilities,Monthly utility payment,1585.0,Net Banking,Water Bill,Chennai,Expense
+TXN-00477,2025-11-11,Groceries,Household grocery purchase,1736.0,Cash,DMart,Pune,Expense
+TXN-00476,2025-11-13,Transport,Daily travel expense,719.0,UPI,Fuel Station,Mumbai,Expense
+TXN-00485,2025-11-13,Utilities,Monthly utility payment,1988.0,Cash,Electricity Board,Delhi,Expense
+TXN-00502,2025-11-13,Shopping,Lifestyle or personal shopping,4229.41,Cash,Lifestyle,Bengaluru,Expense
+TXN-00505,2025-11-13,Shopping,Lifestyle or personal shopping,1771.42,Credit Card,Amazon,Chennai,Expense
+TXN-00479,2025-11-14,Utilities,Monthly utility payment,959.0,UPI,Electricity Board,Chennai,Expense
+TXN-00496,2025-11-14,Shopping,Lifestyle or personal shopping,4274.02,Cash,Amazon,Chennai,Expense
+TXN-00497,2025-11-15,Transport,Daily travel expense,147.0,Debit Card,Metro Card,Chennai,Expense
+TXN-00498,2025-11-15,Transport,Daily travel expense,607.0,Debit Card,Metro Card,Bengaluru,Expense
+TXN-00500,2025-11-15,Transport,Daily travel expense,874.0,UPI,Fuel Station,Hyderabad,Expense
+TXN-00486,2025-11-16,Entertainment,Weekend entertainment spend,1785.38,Cash,Gaming Store,Delhi,Expense
+TXN-00472,2025-11-17,Subscriptions,Recurring digital subscription,845.0,Credit Card,Netflix,Delhi,Expense
+TXN-00492,2025-11-17,Utilities,Monthly utility payment,1201.0,UPI,Broadband,Hyderabad,Expense
+TXN-00489,2025-11-20,Entertainment,Weekend entertainment spend,2592.0,UPI,Weekend Plan,Chennai,Expense
+TXN-00507,2025-11-22,Food,Dining or food delivery,411.25,UPI,Zomato,Mumbai,Expense
+TXN-00473,2025-11-23,Healthcare,Health and wellness expense,389.0,Credit Card,Lab Test,Delhi,Expense
+TXN-00488,2025-11-23,Groceries,Household grocery purchase,632.0,UPI,Local Market,Chennai,Expense
+TXN-00490,2025-11-23,Food,Dining or food delivery,837.5,Cash,Swiggy,Hyderabad,Expense
+TXN-00494,2025-11-23,Groceries,Household grocery purchase,943.0,UPI,BigBasket,Delhi,Expense
+TXN-00508,2025-11-23,Transport,Daily travel expense,895.0,UPI,Uber,Chennai,Expense
+TXN-00475,2025-11-26,Shopping,Lifestyle or personal shopping,5478.33,Credit Card,Local Store,Mumbai,Expense
+TXN-00478,2025-11-28,Shopping,Lifestyle or personal shopping,4183.22,Debit Card,Amazon,Bengaluru,Expense
+TXN-00491,2025-11-28,Food,Dining or food delivery,939.68,UPI,Cafe,Delhi,Expense
+TXN-00474,2025-11-29,Groceries,Household grocery purchase,808.0,UPI,Reliance Fresh,Hyderabad,Expense
+TXN-00503,2025-11-30,Transport,Daily travel expense,206.0,UPI,Uber,Chennai,Expense
+TXN-00509,2025-12-02,Salary,Monthly salary credit,83043.0,Net Banking,Primary Employer,Chennai,Income
+TXN-00529,2025-12-02,Entertainment,Weekend entertainment spend,607.5,Debit Card,Weekend Plan,Hyderabad,Expense
+TXN-00546,2025-12-02,Shopping,Lifestyle or personal shopping,3641.6,Net Banking,Local Store,Mumbai,Expense
+TXN-00511,2025-12-03,Rent,Monthly rent transfer,23345.0,Net Banking,Property Owner,Mumbai,Expense
+TXN-00514,2025-12-03,Subscriptions,Recurring digital subscription,517.0,Debit Card,YouTube Premium,Hyderabad,Expense
+TXN-00535,2025-12-03,Groceries,Household grocery purchase,1568.0,Cash,BigBasket,Hyderabad,Expense
+TXN-00519,2025-12-06,Utilities,Monthly utility payment,2006.0,Cash,Electricity Board,Bengaluru,Expense
+TXN-00544,2025-12-10,Food,Dining or food delivery,172.0,Debit Card,Zomato,Delhi,Expense
+TXN-00527,2025-12-12,Entertainment,Weekend entertainment spend,384.75,Debit Card,BookMyShow,Hyderabad,Expense
+TXN-00510,2025-12-14,Bonus,Quarterly or festive bonus,11465.0,Net Banking,Performance Bonus,Delhi,Income
+TXN-00516,2025-12-14,Food,Dining or food delivery,451.25,UPI,Cafe,Bengaluru,Expense
+TXN-00522,2025-12-15,Groceries,Household grocery purchase,1495.0,UPI,Reliance Fresh,Chennai,Expense
+TXN-00531,2025-12-15,Food,Dining or food delivery,180.0,Debit Card,Swiggy,Hyderabad,Expense
+TXN-00515,2025-12-16,Utilities,Monthly utility payment,1143.0,Cash,Broadband,Pune,Expense
+TXN-00545,2025-12-16,Food,Dining or food delivery,364.0,UPI,Swiggy,Chennai,Expense
+TXN-00521,2025-12-17,Groceries,Household grocery purchase,1190.0,UPI,BigBasket,Delhi,Expense
+TXN-00538,2025-12-17,Transport,Daily travel expense,336.0,Debit Card,Fuel Station,Chennai,Expense
+TXN-00540,2025-12-17,Education,Learning and skill-building expense,3192.4,Credit Card,Udemy,Chennai,Expense
+TXN-00543,2025-12-17,Travel,Planned travel expense,3549.15,Debit Card,Train Ticket,Bengaluru,Expense
+TXN-00523,2025-12-19,Groceries,Household grocery purchase,1651.0,UPI,DMart,Hyderabad,Expense
+TXN-00530,2025-12-19,Food,Dining or food delivery,250.0,UPI,Swiggy,Hyderabad,Expense
+TXN-00528,2025-12-20,Utilities,Monthly utility payment,1537.0,Debit Card,Water Bill,Pune,Expense
+TXN-00536,2025-12-20,Food,Dining or food delivery,672.5,Debit Card,Cafe,Bengaluru,Expense
+TXN-00542,2025-12-20,Education,Learning and skill-building expense,1016.6,UPI,Coursera,Pune,Expense
+TXN-00547,2025-12-21,Groceries,Household grocery purchase,797.0,UPI,Local Market,Mumbai,Expense
+TXN-00537,2025-12-22,Groceries,Household grocery purchase,1381.0,UPI,BigBasket,Chennai,Expense
+TXN-00526,2025-12-23,Food,Dining or food delivery,284.0,UPI,Cafe,Bengaluru,Expense
+TXN-00518,2025-12-24,Transport,Daily travel expense,225.0,UPI,Uber,Bengaluru,Expense
+TXN-00512,2025-12-25,Utilities,Monthly utility payment,1191.0,Net Banking,Electricity Board,Delhi,Expense
+TXN-00513,2025-12-26,Subscriptions,Recurring digital subscription,1191.0,Credit Card,YouTube Premium,Pune,Expense
+TXN-00524,2025-12-26,Groceries,Household grocery purchase,1273.0,Cash,BigBasket,Pune,Expense
+TXN-00541,2025-12-27,Food,Dining or food delivery,372.4,UPI,Quick Bites,Hyderabad,Expense
+TXN-00525,2025-12-28,Travel,Planned travel expense,8783.44,Credit Card,Hotel,Mumbai,Expense
+TXN-00520,2025-12-29,Groceries,Household grocery purchase,1152.0,Debit Card,Local Market,Bengaluru,Expense
+TXN-00532,2025-12-29,Groceries,Household grocery purchase,1193.0,UPI,Local Market,Mumbai,Expense
+TXN-00533,2025-12-29,Travel,Planned travel expense,7182.0,UPI,Airline,Pune,Expense
+TXN-00517,2025-12-31,Shopping,Lifestyle or personal shopping,3640.0,Credit Card,Amazon,Bengaluru,Expense
+TXN-00534,2025-12-31,Healthcare,Health and wellness expense,974.0,UPI,Lab Test,Hyderabad,Expense
+TXN-00539,2025-12-31,Food,Dining or food delivery,276.64,UPI,Zomato,Mumbai,Expense

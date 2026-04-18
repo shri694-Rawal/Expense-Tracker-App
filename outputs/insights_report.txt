@@ -1,0 +1,15 @@
+Expense Tracker Insight Report
+================================
+
+1. Total income is Rs. 1,070,944 and total expense is Rs. 965,359, leaving net savings of Rs. 105,585.
+2. The highest spending category is Rent at Rs. 263,276, which contributes 27.3% of all expenses.
+3. Peak spending happened in 2025-10 with Rs. 93,266, while the most controlled month was 2025-01 with Rs. 68,109.
+4. The most used payment method is Net Banking, covering 73 transactions worth Rs. 1,403,458.
+5. Overspending alerts were detected in 84 month-category combinations. A recent alert is Subscriptions in 2025-12, overshooting budget by Rs. 508.
+6. The overall savings rate is 9.9%. In interviews, you can present this as a decision-support metric that summarizes financial health.
+
+Suggested Actions
+-----------------
+- Review categories that breach budget in consecutive months.
+- Compare weekend vs weekday spending to identify discretionary costs.
+- Use monthly savings rate as a KPI in dashboards and placement discussions.
